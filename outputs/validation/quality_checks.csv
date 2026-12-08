@@ -1,0 +1,15 @@
+check_name,observed,expected,passed,detail
+selected_reconciled,175320,175320,True,
+file_reconciliation_failures,0,0,True,
+staging_count,175320,175320,True,
+fact_count,175320,175320,True,
+duplicate_grain,0,0,True,
+invalid_range,0,0,True,
+invalid_error_arithmetic,0,0,True,
+five_fk_integrity,0,0,True,
+expected_grid,175320,175320,True,"Calendar target, not observed count"
+expected_grid_unique,0,0,True,
+accepted_not_in_grid,0,0,True,
+valid_pairs_python_sql,174853,174853,True,
+format_normalization_failures,0,0,True,
+coverage_valid_pairs,174853,174853,True,

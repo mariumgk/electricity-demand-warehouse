@@ -1,0 +1,8 @@
+quality_key,original_missing,forecast_missing,duplicate,imputed_available,zero_review,excluded_reason
+0,,,,,,UNKNOWN
+1,True,True,False,False,False,MISSING_BOTH
+2,True,True,False,True,False,MISSING_BOTH
+3,False,True,False,False,False,MISSING_FORECAST
+4,True,False,False,True,False,MISSING_ACTUAL
+5,False,False,False,False,False,NONE
+6,False,False,False,False,True,ZERO_REVIEW

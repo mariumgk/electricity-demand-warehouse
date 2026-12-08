@@ -1,0 +1,14 @@
+# Credentials and local state
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+*.pem
+*.key
+__pycache__/
+.ipynb_checkpoints/
+.pbi/
+*.abf
+.DS_Store
+Thumbs.db

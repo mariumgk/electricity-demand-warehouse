@@ -1,0 +1,7 @@
+table,rows
+dim_authority,6
+dim_date,1462
+dim_time,283
+dim_quality,7
+dim_source_batch,9
+fact_demand_forecast_hourly,175320

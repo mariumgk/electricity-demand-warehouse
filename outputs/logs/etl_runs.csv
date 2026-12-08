@@ -1,0 +1,3 @@
+run_id,started_at,finished_at,status,selected_rows,accepted_rows,superseded_rows,quarantined_rows,detail
+20261206T144625804847Z,2026-12-06 14:49:40.066093+00:00,2026-12-06 14:50:40.597575+00:00,PASSED,175320,175320,0,0,Snapshot refresh; diagnostics provisional until scope verified
+20261206T140744056445Z,2026-12-06 14:40:46.077149+00:00,2026-12-06 14:41:47.654133+00:00,PASSED,175320,175320,0,0,Snapshot refresh; diagnostics provisional until scope verified

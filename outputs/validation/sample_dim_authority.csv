@@ -1,0 +1,7 @@
+authority_key,authority_code,authority_name,region,timezone_name,effective_from,effective_to
+0,UNKNOWN,Unknown,UNKNOWN,UTC,1900-01-01 00:00:00+00:00,
+1,CISO,California ISO,CAL,America/Los_Angeles,2022-01-01 00:00:00+00:00,
+2,ERCO,ERCOT,TEX,America/Chicago,2022-01-01 00:00:00+00:00,
+3,PJM,PJM Interconnection,MIDA,America/New_York,2022-01-01 00:00:00+00:00,
+4,NYIS,New York ISO,NY,America/New_York,2022-01-01 00:00:00+00:00,
+5,ISNE,ISO New England,NE,America/New_York,2022-01-01 00:00:00+00:00,

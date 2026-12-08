@@ -1,0 +1,11 @@
+fact_key,authority_key,authority_code,date_key,time_key,quality_key,batch_key,utc_hour,actual_mw,forecast_mw,signed_error_mw,abs_error_mw,squared_error,valid_pair_flag,underforecast_flag,ramp_mw,peak_flag,high_ramp_flag,demand_segment
+1,1,CISO,1,142,5,1,2022-01-01 09:00:00+00:00,22321.0,22631.0,-310.0,310.0,96100.00,True,False,,False,,NORMAL
+2,1,CISO,1,240,5,1,2022-01-01 10:00:00+00:00,21504.0,21766.0,-262.0,262.0,68644.00,True,False,817.0,False,False,NORMAL
+3,1,CISO,1,53,5,1,2022-01-01 11:00:00+00:00,21050.0,21105.0,-55.0,55.0,3025.00,True,False,454.0,False,False,NORMAL
+4,1,CISO,1,175,5,1,2022-01-01 12:00:00+00:00,20874.0,20740.0,134.0,134.0,17956.00,True,True,176.0,False,False,NORMAL
+5,1,CISO,1,160,5,1,2022-01-01 13:00:00+00:00,20895.0,20710.0,185.0,185.0,34225.00,True,True,21.0,False,False,NORMAL
+6,1,CISO,1,119,5,1,2022-01-01 14:00:00+00:00,21276.0,21052.0,224.0,224.0,50176.00,True,True,381.0,False,False,NORMAL
+7,1,CISO,1,75,5,1,2022-01-01 15:00:00+00:00,21947.0,21613.0,334.0,334.0,111556.00,True,True,671.0,False,False,NORMAL
+8,1,CISO,1,56,5,1,2022-01-01 16:00:00+00:00,22047.0,21754.0,293.0,293.0,85849.00,True,True,100.0,False,False,NORMAL
+9,1,CISO,1,233,5,1,2022-01-01 17:00:00+00:00,21765.0,21334.0,431.0,431.0,185761.00,True,True,282.0,False,False,NORMAL
+10,1,CISO,1,224,5,1,2022-01-01 18:00:00+00:00,20995.0,20474.0,521.0,521.0,271441.00,True,True,770.0,False,False,NORMAL

@@ -1,0 +1,2 @@
+-- Which segments have high underforecast frequency for further diagnostic review?
+SELECT authority_code,year,season,local_hour,scope_status,eligible_hours,coverage_pct,large_misses,100.0*large_misses/nullif(positive_pairs,0) large_underforecast_pct FROM analytics.vw_scope_segment_year WHERE scope_status<>'EXCLUDE' AND coverage_pct>=90 AND eligible_hours>=60 ORDER BY large_underforecast_pct DESC NULLS LAST LIMIT 50;

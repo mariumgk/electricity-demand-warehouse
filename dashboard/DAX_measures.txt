@@ -1,0 +1,15 @@
+Eligible Hours = CALCULATE(COUNTROWS('Fact'), 'Fact'[valid_pair_flag] = TRUE())
+
+MAE MW = CALCULATE(AVERAGE('Fact'[abs_error_mw]), 'Fact'[valid_pair_flag] = TRUE())
+
+RMSE MW = SQRT(CALCULATE(AVERAGE('Fact'[squared_error]), 'Fact'[valid_pair_flag] = TRUE()))
+
+Bias MW = CALCULATE(AVERAGE('Fact'[signed_error_mw]), 'Fact'[valid_pair_flag] = TRUE())
+
+WAPE % = DIVIDE(CALCULATE(SUM('Fact'[abs_error_mw]), 'Fact'[valid_pair_flag] = TRUE(), 'Fact'[actual_mw] > 0), CALCULATE(SUM('Fact'[actual_mw]), 'Fact'[valid_pair_flag] = TRUE(), 'Fact'[actual_mw] > 0))
+
+Large Underforecast % = DIVIDE(COUNTROWS(FILTER('Fact', 'Fact'[valid_pair_flag] = TRUE() && 'Fact'[actual_mw] > 0 && 'Fact'[signed_error_mw] > 0.05 * 'Fact'[actual_mw])) + 0, COUNTROWS(FILTER('Fact', 'Fact'[valid_pair_flag] = TRUE() && 'Fact'[actual_mw] > 0)))
+
+Peak WAPE % = CALCULATE([WAPE %], 'Fact'[peak_flag] = TRUE())
+
+Valid Pair Coverage % = DIVIDE(SUM('Coverage'[valid_pairs]), SUM('Coverage'[expected_hours]))

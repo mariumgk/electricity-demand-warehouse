@@ -1,0 +1,9 @@
+check,prior_m2,current,difference
+selected_rows,43800,43800,0
+missing_actual,123,123,0
+missing_forecast,121,121,0
+missing_both,49,49,0
+duplicate_extras,0,0,0
+zero_actual,2,2,0
+zero_forecast,46,46,0
+hour_25,5,5,0

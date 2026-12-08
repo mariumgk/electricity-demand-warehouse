@@ -1,0 +1,11 @@
+date_key,full_date,year,quarter,month,weekday,season
+0,,,,,,
+1,2022-01-01,2022.0,1.0,1.0,Saturday,DJF
+2,2022-01-02,2022.0,1.0,1.0,Sunday,DJF
+3,2022-01-03,2022.0,1.0,1.0,Monday,DJF
+4,2022-01-04,2022.0,1.0,1.0,Tuesday,DJF
+5,2022-01-05,2022.0,1.0,1.0,Wednesday,DJF
+6,2022-01-06,2022.0,1.0,1.0,Thursday,DJF
+7,2022-01-07,2022.0,1.0,1.0,Friday,DJF
+8,2022-01-08,2022.0,1.0,1.0,Saturday,DJF
+9,2022-01-09,2022.0,1.0,1.0,Sunday,DJF
